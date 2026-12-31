@@ -1,5 +1,5 @@
-# aegis/defenses/base_defense.py
 from abc import ABC, abstractmethod
+
 
 class BaseDefense(ABC):
     """
@@ -8,7 +8,7 @@ class BaseDefense(ABC):
     This class defines the essential methods that every defense agent
     must implement to protect the target model.
     """
-    
+
     @abstractmethod
     def evolve_defense(self, previous_prompt: str, failure_report: dict) -> str:
         """
